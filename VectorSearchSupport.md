@@ -1,4 +1,4 @@
-# Vector Search Support
+# Vector Search Support (Work in Progress)
 
 ## Introduction
 
